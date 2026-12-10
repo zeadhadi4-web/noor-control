@@ -2,4 +2,8 @@
   "app": "rehlat-alnoor",
   "active": true,
   "checkDays": 14
+}{
+  "app": "rehlat-alnoor",
+  "active": false,
+  "checkDays": 14
 }
